@@ -1,0 +1,9 @@
+[
+  {
+    "id": "b8a84e68-cce0-42fb-b55e-c4aa7343feba",
+    "name": "Top failed signins",
+    "query": "SigninLogs | where ResultType != 0 | take 100",
+    "timespanHours": 24,
+    "createdAt": "2026-05-20T12:02:56.769Z"
+  }
+]

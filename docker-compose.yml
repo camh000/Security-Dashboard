@@ -1,0 +1,14 @@
+services:
+  dashboard:
+    build: .
+    image: security-dashboard:local
+    container_name: security-dashboard
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env.local
+    environment:
+      NODE_ENV: production
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
